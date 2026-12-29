@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05050b">
+  <title>Para mi princesa hermosa ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="top-note">
+    <span>CON AMOR PARA TI MI NIÑA</span>
+    <span class="tiny-heart">♡</span>
+  </header>
+
+  <main class="experience">
+    <p class="intro" id="intro">Un detalle especial para ti...</p>
+
+    <section class="book-stage" aria-label="Libro interactivo">
+      <div class="book" id="book">
+        <div class="pages-stack"></div>
+
+        <article class="paper page">
+          <div class="page-inner">
+            <p class="chapter">01 · PARA TI</p>
+            <h2>Hola, mi amor</h2>
+            <p>Quise hacerte este pequeño regalo de una manera diferente. No es un libro cualquiera: 
+              es un rinconcito hecho para recordarte lo importante, especial y querida que eres para mí, y con objetivo de sacarte la mente un rato de los problemas y cosas malas</p>
+            <p class="script">Cáada página está escrita para que sepas lo importante que eres en mi vida</p>
+            <span class="page-number">1</span>
+          </div>
+        </article>
+
+        <article class="paper page">
+          <div class="page-inner">
+          
+            <div class="photo-frame">
+              <img src="ry.jpeg" alt="Un recuerdo especial" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <p>Mi niña, eres muy importante para mi, Me encanta tu manera de ser conmigo, tu corazón y esos pequeños detalles que quizás pasan desapercibidos para ti,
+               pero que para mí significan muchísimo, no te dejes decaer por situaciones dificiles, eres una mujer fuerte, me tienes a mi y conmigo puedes 
+               encontar refugio donde abrigarte, eres una mujer hermosa, contigo quiero todo en esta vida, icluyendo tener nuestros hijos.
+              </p>
+            <span class="page-number"></span>
+          </div>
+        </article>
+
+
+
+
+
+
+
+        <article class="paper page">
+          <div class="page-inner final-page">
+            <span class="ornament">♡</span>
+            <p class="chapter">Mi niña</p>
+            <h2>Esto es un pequeño detalle para olvidar los malos momentos</h2>
+            <p>Este libro tiene un final, pero lo que deseo seguir construyendo contigo no tiene final</p>
+            <p class="script">Te quiero muchísimo mi princesa</p>
+            <p class="signature">Eres la mayor pero siempres seras mi niña.<br><strong>de parte de tu niño lindo❤😏</strong></p>
+            <span class="page-number"></span>
+          </div>
+        </article>
+
+        <button class="cover" id="cover" type="button" aria-label="Toca para abrir el libro">
+          <span class="cover-frame"></span>
+          <span class="cover-star">✧</span>
+          <span class="cover-kicker">UN DETALLE ESPECIAL</span>
+          <span class="cover-title">Para mi<br><em>princesa hermosa</em></span>
+          <span class="cover-heart">♡</span>
+          <span class="cover-prompt">TOCA PARA ABRIR</span>
+        </button>
+      </div>
+    </section>
+
+    <p class="instruction" id="instruction">Toca la portada para descubrir tu sorpresa</p>
+
+    <nav class="book-controls" id="controls" aria-label="Controles del libro" hidden>
+      <button type="button" id="prev" aria-label="Volver atrás o cerrar el libro">‹</button>
+      <span id="page-indicator">1 / 3</span>
+      <button type="button" id="next" aria-label="Página siguiente">›</button>
+    </nav>
+  </main>
+
+  <footer class="footer">HECHO PARA TI, CON MUCHO CARIÑO <span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
